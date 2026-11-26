@@ -1,16 +1,5 @@
 { config, pkgs, ... }:
 {
-  imports =
-    [
-      ./sound.nix
-      ./printers.nix
-      ./email.nix
-      ./locale.nix
-      ./wayland.nix
-      ./environment.nix
-      ./packages.nix
-      # ./web-server.nix
-    ];
 
   # Allow software with an unfree license
   # nixpkgs.config.allowUnfree = true;

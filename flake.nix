@@ -22,6 +22,13 @@
             (./. + "/${hostnameNew}-hardware-configuration.nix")
             (./. + "/${hostnameNew}.nix")
             ./base.nix
+            ./sound.nix
+            ./printers.nix
+            ./email.nix
+            ./locale.nix
+            ./wayland.nix
+            ./environment.nix
+            ./packages.nix
             ./secrets.nix
             ./shannagh-wifi.nix
             ./scheduling/sync-email.nix
@@ -41,6 +48,13 @@
             (./. + "/${hostnameNew}-hardware-configuration.nix")
             (./. + "/${hostnameNew}.nix")
             ./base.nix
+            ./sound.nix
+            ./printers.nix
+            ./email.nix
+            ./locale.nix
+            ./wayland.nix
+            ./environment.nix
+            ./packages.nix
             ./secrets.nix
             ./shannagh-wifi.nix
           ];
@@ -48,6 +62,6 @@
 
     }; # nixosConfigurations
 
-  };
+  }; # outputs
 
 }

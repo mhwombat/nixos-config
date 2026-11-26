@@ -62,7 +62,6 @@ with pkgs;
     mullvad-browser
     nix-direnv
     nix-index # provides nix-locate
-#    noson # sonos alternative
     notmuch
     # onedrive
     pandoc
@@ -75,7 +74,7 @@ with pkgs;
     signal-desktop # X-only
     starship
     sunsetr # blue light filter for nighttime
-    # sway enabled in wayland.nix
+    # sway enable in wayland.nix if you want it
     textadept
     texliveFull # texlive.combined.scheme-full
     thunar
@@ -85,7 +84,7 @@ with pkgs;
     # via
     # vial
     vlc
-    waybar # wayland only # used by my niri config
+    waybar # wayland only, used by my niri config
     wdiff
     # wev # X and wayland, installed with sway by default
     wezterm
