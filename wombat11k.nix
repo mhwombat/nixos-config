@@ -1,5 +1,6 @@
 { config, pkgs, ... }:
 
+with pkgs;
 {
 
   # Bootloader.
@@ -17,6 +18,11 @@
 
   # Enable the OpenSSH daemon.
   # services.sshd.enable = true;
+
+  # Extra packages for this machine
+  environment.systemPackages = [
+    kodi
+  ];
 
 #  # Automatic upgrades
 #  system.autoUpgrade = {
